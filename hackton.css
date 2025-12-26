@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 104px;
+}
+header img{
+    width: 40px;
+    height: 40px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo img{
+    width: 40px;
+    height: 40px;
+}
+header h2{
+   font-size: 20px;
+   font-weight: 700;
+   line-height: 24px;
+   display: flex;
+   align-items: center;
+   margin: 0;
+}
+header nav{
+    display: flex;
+    align-items: center;
+}
+header ul{
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+
+}
+header ul a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+    color:#000000;
+    margin: 0;
+    padding: 0;
+}
+header button{
+    width: 153px;
+    height: 56px;
+    background-color: #000000;
+    color: white;
+    border-radius: 4px;
+}
+section{
+    display: flex;
+    margin: auto;
+    align-items: center;
+    padding-top: 60px;
+}
+.header-body{
+    width: 600px;
+    height: 376px;
+    padding-top: 206px ;
+    
+}
+.header-body h1{
+    font-size: 48px;
+    font-weight: 800px;
+    line-height: 56px;
+    font-style:inherit;
+}
+.header-body p{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400px;
+    position: relative;
+    color: #71717A;
+    padding-top: 32px;
+}
+.content-body{
+    width: 889px;
+    height: 596px;
+}
+.icon{
+    display: flex;
+    gap:32px;
+}
+.my-skills{
+    padding-top: 60px;
+   text-align: center;
+   font-size: 48px;
+   font-weight: 800px;
+}
+.bottom-boddy{
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+}
+.skills{
+    width: calc(100vw / 5 -60px);
+    display: flex;
+    gap: 71.5px;
+}
+.skills1{
+    padding-top:20px ;
+     width: calc(100vw / 5 -60px);
+    display: flex;
+    gap: 71.5px;
+    padding-bottom: 60px;
+}
+.bottom{
+    display: flex;
+    justify-content:center ;
+}
+.bottom h2{
+    font-size: 48px;
+    font-weight: 400px;
+    line-height: 56px;
+}
